@@ -1,2 +1,1 @@
 # github-sync
-hello world
