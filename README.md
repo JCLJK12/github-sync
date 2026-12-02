@@ -1,4 +1,2 @@
 # github-sync
-
-hihejeieiie
-pretest
+ehehehe
